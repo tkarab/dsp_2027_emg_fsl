@@ -1,1 +1,10 @@
+ipykernel
+ipywidgets
+keras
+matplotlib
 nbstripout
+numpy
+pandas
+scipy
+tensorflow
+tqdm
