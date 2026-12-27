@@ -10,3 +10,7 @@ __pycache__/
 
 # Environment variables and API keys
 .env
+
+# Ignores all changes in the Data folder, except the configuration json files
+/Data/*
+!/Data/Config/

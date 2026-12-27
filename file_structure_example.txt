@@ -1,0 +1,12 @@
+Data/
+├── Ninapro/                          # Raw .mat recordings
+├── Separated/
+│   ├── db1.npz
+│   ├── db2.npz
+│   ├── db5.npz
+│   └── DB6/db6_s1/s1_d1_t1.npz        # Intermediate from the proposed separator
+└── Preprocessed/
+    ├── DB1/db1_rms_50.npz
+    ├── DB2/rms/db2_rms_50.npz
+    ├── DB5/db5_rms_50.npz
+    └── DB6/rms200/db6_s1/s1_d1_t1.npz # What Experiment 4 loads
