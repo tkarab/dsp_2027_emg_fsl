@@ -1,7 +1,0 @@
-{
-    "evaluation_seed": 42,
-    "validation": [
-        "seed_42/7W5S/validation/5cal/s01_d04_t02_f3fc8cb52f1ff4b8.json"
-    ],
-    "test": []
-}
