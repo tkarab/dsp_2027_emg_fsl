@@ -1,0 +1,17 @@
+{
+    "evaluation_seed": 42,
+    "validation": [
+        "seed_42/7W5S/validation/5cal/s01_d04_t02_f3fc8cb52f1ff4b8.json",
+        "seed_42/7W5S/validation/5cal/s02_d04_t02_b26a51f144f073b5.json",
+        "seed_42/7W5S/validation/5cal/s03_d04_t02_a73566c782b23c3c.json",
+        "seed_42/7W5S/validation/5cal/s04_d04_t02_a51b3e5f96fc9df3.json"
+    ],
+    "test": [
+        "seed_42/7W5S/test/20cal/s01_d05_t01_c610243502c51017.json",
+        "seed_42/7W5S/test/20cal/s01_d05_t02_4767c0a1de602cbd.json",
+        "seed_42/7W5S/test/20cal/s02_d05_t01_577735793bb8a9a5.json",
+        "seed_42/7W5S/test/20cal/s02_d05_t02_db8a61800c0ade5a.json",
+        "seed_42/7W5S/test/20cal/s03_d05_t01_55733b2f19c32238.json",
+        "seed_42/7W5S/test/20cal/s03_d05_t02_3398c53202d9da99.json"
+    ]
+}
