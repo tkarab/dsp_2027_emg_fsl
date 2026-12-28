@@ -13,8 +13,8 @@
             "new_freq": 100
         },
         "DISCARD": {
-            "seconds_to_keep": 2.0,
-            "fs": 100
+            "seconds_to_keep": "-",
+            "fs": "-"
         },
         "LOWPASS": {
             "fc": 1,
@@ -23,8 +23,8 @@
         },
         "MIN-MAX": {},
         "M-LAW": {
-            "mu": 2048,
-            "scaling_type": "all"
+            "mu": "-",
+            "scaling_type": "-"
         },
         "SEGMENT": {
             "window_size_ms": 150,
