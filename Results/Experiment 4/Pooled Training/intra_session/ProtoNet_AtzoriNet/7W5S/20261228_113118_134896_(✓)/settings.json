@@ -1,0 +1,154 @@
+{
+    "backbone": "atzorinet_encoder",
+    "backbone_settings": {
+        "extra_layers": 0,
+        "add_dropout": false,
+        "add_regularizer": true,
+        "l2": 0.0005
+    },
+    "network_type": "protoNet",
+    "training_scope": "pooled",
+    "session_mode": "intra_session",
+    "subjects": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+    ],
+    "way": 7,
+    "shot": 5,
+    "embedding_size": 64,
+    "input_shape": [
+        15,
+        14,
+        1
+    ],
+    "training_settings": {
+        "epochs": 50,
+        "batch_size": 128,
+        "batches_per_epoch": 1000,
+        "learning_rate": 0.001,
+        "patience": 10
+    },
+    "siamnet_distance_fn": null,
+    "preprocessing": {
+        "ops": {
+            "SUBSAMPLE": true,
+            "DISCARD": true,
+            "LOWPASS": true,
+            "MIN-MAX": true,
+            "M-LAW": false,
+            "SEGMENT": true
+        },
+        "params": {
+            "SUBSAMPLE": {
+                "init_freq": 2000,
+                "new_freq": 100
+            },
+            "DISCARD": {
+                "seconds_to_keep": 1.5,
+                "fs": 100
+            },
+            "LOWPASS": {
+                "fc": 1,
+                "fs": 100,
+                "N": 1
+            },
+            "MIN-MAX": {},
+            "M-LAW": {
+                "mu": 2048,
+                "scaling_type": "all"
+            },
+            "SEGMENT": {
+                "window_size_ms": 150,
+                "window_step_ms": 60,
+                "fs": 100
+            }
+        }
+    },
+    "augmentation": {
+        "ops": {
+            "AWGN": true,
+            "FLIP": false
+        },
+        "params": {
+            "AWGN": {
+                "snr_db": 25
+            },
+            "FLIP": null
+        }
+    },
+    "augmentation_enabled": true,
+    "train_sessions": [
+        [
+            1,
+            1
+        ],
+        [
+            1,
+            2
+        ],
+        [
+            2,
+            1
+        ],
+        [
+            2,
+            2
+        ],
+        [
+            3,
+            1
+        ],
+        [
+            3,
+            2
+        ],
+        [
+            4,
+            1
+        ]
+    ],
+    "validation_sessions": [
+        [
+            4,
+            2
+        ]
+    ],
+    "test_sessions": [
+        [
+            5,
+            1
+        ],
+        [
+            5,
+            2
+        ]
+    ],
+    "support_repetitions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "query_repetitions": [
+        9,
+        10,
+        11,
+        12
+    ],
+    "validation_calibrations": 5,
+    "test_calibrations": 20,
+    "evaluation_seed": 42,
+    "voting_method": "majority"
+}
