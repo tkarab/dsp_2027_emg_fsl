@@ -1,8 +1,0 @@
-{
-    "status": "completed",
-    "subjects_evaluated": 10,
-    "expected_subjects": 10,
-    "test_sessions_per_subject": 2,
-    "calibrations_per_session": 20,
-    "mean_accuracy": 0.6780357142857143
-}
